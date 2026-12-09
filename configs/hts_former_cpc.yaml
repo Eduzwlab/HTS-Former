@@ -1,0 +1,26 @@
+# HTS-Former on CPC (patient-level five-fold cross-validation)
+datasets: cpc
+dataset_root: ./features/CPC      # label.csv and fold<k>/pt/<slide_id>.pt (features of the instance encoder of fold k)
+split_file: ./splits/cpc.csv        # patient-level split shared by both stages (export_splits.py)
+fold_features: true                  # fold k reads the features of the instance encoder of fold k
+model: HTS-Former
+pos: cca                             # CATA module enabled
+cata_mode: replicate                 # compact grid completed with replicated tiles
+cc_softmax: query                    # attention normalized across the query positions of each column
+cv_fold: 5
+val_ratio: 0.1                       # 10% of each class of the training partition for checkpoint selection
+select_metric: macro                 # checkpoint selected by macro-averaged AUC on the checkpoint-selection set
+seed: 1
+n_classes: 3
+num_epoch: 200
+early_stopping: false                # all 200 epochs are trained
+opt: adam
+lr: 0.0002
+weight_decay: 0.00001
+lr_sche: cosine
+batch_size: 1
+dropout: 0.25
+n_heads: 8
+model_path: ./results
+project: pam50
+title: hts_former_cpc

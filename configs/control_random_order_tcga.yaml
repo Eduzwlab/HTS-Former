@@ -1,0 +1,12 @@
+# Control: tile order permuted within each bag during training and at evaluation (fixed permutation per slide)
+datasets: tcga
+dataset_root: ./features/TCGA-PRAD
+split_file: ./splits/tcga.csv
+fold_features: true
+model: HTS-Former
+pos: cca
+cata_mode: replicate
+cc_softmax: query
+group_shuffle: true
+eval_shuffle: true
+title: control_random_order_tcga

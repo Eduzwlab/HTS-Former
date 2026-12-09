@@ -1,0 +1,8 @@
+# Ablation: bag classifier on features of the original RetCCL weights, without the first stage (one feature set)
+datasets: cpc
+dataset_root: ./features/CPC_retccl
+split_file: ./splits/cpc.csv
+fold_features: false
+model: HTS-Former
+pos: cca
+title: ablation_retccl_frozen_cpc

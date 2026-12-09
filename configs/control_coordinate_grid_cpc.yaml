@@ -1,0 +1,12 @@
+# Control: tiles placed at their WSI coordinates (h5_dir), empty positions masked, attention normalized over the keys
+datasets: cpc
+dataset_root: ./features/CPC
+split_file: ./splits/cpc.csv
+fold_features: true
+model: HTS-Former
+pos: cca
+cata_mode: coord
+cc_softmax: key
+coord_step: 512
+h5_dir: ./features/CPC/h5
+title: control_coordinate_grid_cpc

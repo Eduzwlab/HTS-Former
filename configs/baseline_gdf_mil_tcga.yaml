@@ -1,0 +1,7 @@
+# Competing MIL method: gdf_mil (same instance encoders, splits, seed, and training settings as HTS-Former)
+datasets: tcga
+dataset_root: ./features/TCGA-PRAD
+split_file: ./splits/tcga.csv
+fold_features: true
+model: gdf_mil
+title: baseline_gdf_mil_tcga

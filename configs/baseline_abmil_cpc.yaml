@@ -1,0 +1,7 @@
+# Competing MIL method: abmil (same instance encoders, splits, seed, and training settings as HTS-Former)
+datasets: cpc
+dataset_root: ./features/CPC
+split_file: ./splits/cpc.csv
+fold_features: true
+model: abmil
+title: baseline_abmil_cpc

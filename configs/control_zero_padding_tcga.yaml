@@ -1,0 +1,10 @@
+# Control: compact grid completed with masked zeros, attention normalized over the keys
+datasets: tcga
+dataset_root: ./features/TCGA-PRAD
+split_file: ./splits/tcga.csv
+fold_features: true
+model: HTS-Former
+pos: cca
+cata_mode: zeromask
+cc_softmax: key
+title: control_zero_padding_tcga

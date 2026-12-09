@@ -1,0 +1,8 @@
+# Ablation: HTS-Former without CATA (other settings as in hts_former_tcga.yaml)
+datasets: tcga
+dataset_root: ./features/TCGA-PRAD
+split_file: ./splits/tcga.csv
+fold_features: true
+model: HTS-Former
+pos: none
+title: ablation_wo_cata_tcga

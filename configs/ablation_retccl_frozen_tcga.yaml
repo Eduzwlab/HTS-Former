@@ -1,0 +1,8 @@
+# Ablation: bag classifier on features of the original RetCCL weights, without the first stage (one feature set)
+datasets: tcga
+dataset_root: ./features/TCGA-PRAD_retccl
+split_file: ./splits/tcga.csv
+fold_features: false
+model: HTS-Former
+pos: cca
+title: ablation_retccl_frozen_tcga
